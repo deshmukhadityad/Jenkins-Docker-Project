@@ -1,6 +1,8 @@
-public static void main(string[] args)
+class Multiply{
+public static void main(String[] args)
 {
-    int a =10;
+    int a =20;
     int b=20;
-    Ssytem.out.println("Multiplcation of two numbers "+ a*b);
+    System.out.println("Multiplcation of two numbers "+ a*b);
+}
 }
